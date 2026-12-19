@@ -1,0 +1,30 @@
+{
+  "case": "onboard-omission",
+  "extra_arcs": [
+    [
+      "E1:replyUnavailable",
+      "A2:validationBlocked"
+    ]
+  ],
+  "links": [
+    "q11",
+    "q21",
+    "r11"
+  ],
+  "mutant_arcs": [
+    [
+      "E1:replyUnavailable",
+      "A1:validationBlocked"
+    ],
+    [
+      "E1:replyUnavailable",
+      "A2:validationBlocked"
+    ]
+  ],
+  "original_arcs": [
+    [
+      "E1:replyUnavailable",
+      "A1:validationBlocked"
+    ]
+  ]
+}

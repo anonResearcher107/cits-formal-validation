@@ -1,0 +1,8 @@
+[
+  {"case":"onboard-omission","base":"P0","target":"P1","edits":[["+q21","P1","6.2.3.4.1"]]},
+  {"case":"onboard","base":"P0","target":"P1","edits":[["+q21","P1","6.2.3.4.1"],["+r21","P1","6.2.3.4.2"]]},
+  {"case":"onboard-wrong-source","base":"P0","target":"P1","edits":[["+q21","P1","6.2.3.4.1"],["+r21","P1","6.2.3.4.1"]]},
+  {"case":"migrate-retain-old","base":"P1","target":"P2","edits":[["+q22","P2","6.2.3.4.1"],["+r22","P2","6.2.3.4.2"]]},
+  {"case":"migrate-stale-request","base":"P1","target":"P2","edits":[["-r21","P1","6.2.3.4.2"],["+q22","P2","6.2.3.4.1"],["+r22","P2","6.2.3.4.2"]]},
+  {"case":"migrate","base":"P1","target":"P2","edits":[["-q21","P1","6.2.3.4.1"],["-r21","P1","6.2.3.4.2"],["+q22","P2","6.2.3.4.1"],["+r22","P2","6.2.3.4.2"]]}
+]

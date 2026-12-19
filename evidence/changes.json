@@ -1,0 +1,31 @@
+{
+  "migrate": {
+    "add": [
+      "q22",
+      "r22"
+    ],
+    "baseline": "P1",
+    "preserve": [
+      "q11",
+      "r11"
+    ],
+    "remove": [
+      "q21",
+      "r21"
+    ],
+    "target": "P2"
+  },
+  "onboard": {
+    "add": [
+      "q21",
+      "r21"
+    ],
+    "baseline": "P0",
+    "preserve": [
+      "q11",
+      "r11"
+    ],
+    "remove": [],
+    "target": "P1"
+  }
+}

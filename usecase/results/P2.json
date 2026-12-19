@@ -1,0 +1,60 @@
+{
+  "assets": {
+    "0": {
+      "associated_assets": {
+        "issuers": {
+          "2": "E1"
+        },
+        "validators": {
+          "2": "E1"
+        }
+      },
+      "name": "A1",
+      "type": "AA"
+    },
+    "1": {
+      "associated_assets": {
+        "issuers": {
+          "3": "E2"
+        },
+        "validators": {
+          "3": "E2"
+        }
+      },
+      "name": "A2",
+      "type": "AA"
+    },
+    "2": {
+      "associated_assets": {
+        "recipients": {
+          "0": "A1"
+        },
+        "senders": {
+          "0": "A1"
+        }
+      },
+      "name": "E1",
+      "type": "EA"
+    },
+    "3": {
+      "associated_assets": {
+        "recipients": {
+          "1": "A2"
+        },
+        "senders": {
+          "1": "A2"
+        }
+      },
+      "name": "E2",
+      "type": "EA"
+    }
+  },
+  "metadata": {
+    "MAL-Toolbox Version": "2.11.0",
+    "info": "Created by the mal-toolbox model python module.",
+    "langID": "S4",
+    "langVersion": "1.0.0",
+    "malVersion": "0.1.0-SNAPSHOT",
+    "name": "P2"
+  }
+}

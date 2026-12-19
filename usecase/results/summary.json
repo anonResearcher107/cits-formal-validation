@@ -1,0 +1,12 @@
+{
+  "built": 256,
+  "count": 70,
+  "paired": 16,
+  "one_peer": 4,
+  "coverage": 16,
+  "graph": 16,
+  "count_graph": 6,
+  "paired_graph": 1,
+  "exact": 1,
+  "mutant_diff": 240
+}

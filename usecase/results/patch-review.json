@@ -1,0 +1,119 @@
+[
+  {
+    "case": "onboard-omission",
+    "missing": [
+      "r21"
+    ],
+    "extra": [],
+    "unsupported": [],
+    "graph_ok": false,
+    "arcs": [
+      [
+        "E1:replyUnavailable",
+        "A1:validationBlocked"
+      ]
+    ],
+    "ready": false
+  },
+  {
+    "case": "onboard",
+    "missing": [],
+    "extra": [],
+    "unsupported": [],
+    "graph_ok": true,
+    "arcs": [
+      [
+        "E1:replyUnavailable",
+        "A1:validationBlocked"
+      ],
+      [
+        "E1:replyUnavailable",
+        "A2:validationBlocked"
+      ]
+    ],
+    "ready": true
+  },
+  {
+    "case": "onboard-wrong-source",
+    "missing": [],
+    "extra": [],
+    "unsupported": [
+      "+r21"
+    ],
+    "graph_ok": true,
+    "arcs": [
+      [
+        "E1:replyUnavailable",
+        "A1:validationBlocked"
+      ],
+      [
+        "E1:replyUnavailable",
+        "A2:validationBlocked"
+      ]
+    ],
+    "ready": false
+  },
+  {
+    "case": "migrate-retain-old",
+    "missing": [],
+    "extra": [
+      "q21",
+      "r21"
+    ],
+    "unsupported": [],
+    "graph_ok": false,
+    "arcs": [
+      [
+        "E1:replyUnavailable",
+        "A1:validationBlocked"
+      ],
+      [
+        "E1:replyUnavailable",
+        "A2:validationBlocked"
+      ],
+      [
+        "E2:replyUnavailable",
+        "A2:validationBlocked"
+      ]
+    ],
+    "ready": false
+  },
+  {
+    "case": "migrate-stale-request",
+    "missing": [],
+    "extra": [
+      "q21"
+    ],
+    "unsupported": [],
+    "graph_ok": true,
+    "arcs": [
+      [
+        "E1:replyUnavailable",
+        "A1:validationBlocked"
+      ],
+      [
+        "E2:replyUnavailable",
+        "A2:validationBlocked"
+      ]
+    ],
+    "ready": false
+  },
+  {
+    "case": "migrate",
+    "missing": [],
+    "extra": [],
+    "unsupported": [],
+    "graph_ok": true,
+    "arcs": [
+      [
+        "E1:replyUnavailable",
+        "A1:validationBlocked"
+      ],
+      [
+        "E2:replyUnavailable",
+        "A2:validationBlocked"
+      ]
+    ],
+    "ready": true
+  }
+]

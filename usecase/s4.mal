@@ -1,0 +1,16 @@
+#id: "S4"
+#version: "1.0.0"
+
+category Validation {
+  asset AA {
+    | validationBlocked
+  }
+  asset EA {
+    | replyUnavailable
+      -> recipients.validationBlocked
+  }
+}
+associations {
+  AA [senders] * <-- Request --> * [validators] EA
+  EA [issuers] * <-- Reply --> * [recipients] AA
+}
