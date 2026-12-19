@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+usecase/results/*.json linguist-generated=true
+evidence/*.svg linguist-generated=true

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: "Towards Trustworthy Continuous Threat Modeling: Formal Validation of Architectural Changes in C-ITS — Supplementary Material"
+message: "Please cite the accompanying manuscript and identify the commit used for reproduction. Author identities are withheld for review."
+authors:
+  - name: "Anonymous authors"
+keywords:
+  - continuous threat modeling
+  - C-ITS
+  - Meta Attack Language
+  - model validation
+  - mutation testing
