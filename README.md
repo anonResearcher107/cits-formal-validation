@@ -61,4 +61,4 @@ The examples are synthetic. Counts describe a bounded model with two possible pa
 
 ## Citation
 
-The [citation metadata](CITATION.cff) preserve the manuscript's anonymous review format. Please identify the exact Git commit when reporting a reproduction.
+The [citation metadata](CITATION.cff) preserve the manuscript's anonymous review format.
